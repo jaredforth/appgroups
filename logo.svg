@@ -9,9 +9,11 @@
   <g filter="url(#rough)" stroke="#888">
     <!-- loose frame, not quite closed -->
     <path d="M66 8C34 5 8 28 9 60c1 32 25 53 54 51 29-2 50-24 48-54C109 31 90 11 58 10" stroke-width="1.5" opacity=".7"/>
-    <!-- three stacked tiles: the group -->
+    <!-- three stacked tiles: the group (bbox centred on the circle at 60,60) -->
+    <g transform="translate(5 9)">
     <rect x="38" y="24" width="44" height="30" rx="8" stroke-width="2.6" opacity=".55"/>
     <rect x="33" y="36" width="44" height="30" rx="8" stroke-width="2.6" opacity=".85"/>
     <rect x="28" y="48" width="44" height="30" rx="8" stroke-width="3.2" fill="#888"/>
+    </g>
   </g>
 </svg>
