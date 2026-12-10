@@ -6,12 +6,12 @@
       <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
     </filter>
   </defs>
-  <g filter="url(#rough)" stroke="#1f1f1f">
+  <g filter="url(#rough)" stroke="#888">
     <!-- loose frame, not quite closed -->
-    <path d="M66 8C34 5 8 28 9 60c1 32 25 53 54 51 29-2 50-24 48-54C109 31 90 11 58 10" stroke-width="1.5" opacity=".5"/>
+    <path d="M66 8C34 5 8 28 9 60c1 32 25 53 54 51 29-2 50-24 48-54C109 31 90 11 58 10" stroke-width="1.5" opacity=".7"/>
     <!-- three stacked tiles: the group -->
-    <rect x="38" y="24" width="44" height="30" rx="8" stroke-width="2.6" opacity=".4"/>
-    <rect x="33" y="36" width="44" height="30" rx="8" stroke-width="2.6" opacity=".7"/>
-    <rect x="28" y="48" width="44" height="30" rx="8" stroke-width="3.2" fill="#9a9a9a"/>
+    <rect x="38" y="24" width="44" height="30" rx="8" stroke-width="2.6" opacity=".55"/>
+    <rect x="33" y="36" width="44" height="30" rx="8" stroke-width="2.6" opacity=".85"/>
+    <rect x="28" y="48" width="44" height="30" rx="8" stroke-width="3.2" fill="#888"/>
   </g>
 </svg>
