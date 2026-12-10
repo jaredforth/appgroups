@@ -111,6 +111,7 @@ struct Editor: View {
 }
 
 struct GroupForm: View {
+    @EnvironmentObject var store: Store
     @Binding var g: AppGroup
     var delete: () -> Void
     let letters = ["S", "M", "T", "W", "T", "F", "S"]
@@ -118,6 +119,10 @@ struct GroupForm: View {
     var body: some View {
         Form {
             TextField("Name", text: $g.name)
+            HStack {
+                Button("Open now") { store.run(g, open: true) }
+                Button("Close now") { store.run(g, open: false) }
+            }
             Section("Apps") {
                 ForEach(g.apps) { t in
                     HStack {
