@@ -88,6 +88,7 @@ struct MenuContent: View {
             }
         }
         Divider()
+        Button("Close all groups") { store.groups.forEach { store.run($0, open: false) } }
         Button("Edit…") { openWindow(id: "edit"); NSApp.activate(ignoringOtherApps: true) }
         Button("Quit") { NSApp.terminate(nil) }
     }
